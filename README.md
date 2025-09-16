@@ -1,4 +1,4 @@
-## Hi there 👋
+My name is Bartlomiej Baldyga, I currently attend Mohawk college for network engineering
 
 <!--
 **bartlomiejbaldyga/bartlomiejbaldyga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
